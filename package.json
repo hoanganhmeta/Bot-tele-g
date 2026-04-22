@@ -1,0 +1,12 @@
+{
+  "name": "tele-fb-checker",
+  "version": "1.0.0",
+  "main": "api/webhook.js",
+  "dependencies": {
+    "telegraf": "^4.15.3",
+    "axios": "^1.6.8"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
